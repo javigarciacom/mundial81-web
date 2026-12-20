@@ -1192,3 +1192,96 @@ td small {
     flex-direction: row;
   }
 }
+
+/* The whole lap must stay clear of the timing and speed displays. */
+#hud.overview {
+  --bar-height: clamp(42px, 7vh, 68px);
+  --foot: 0px;
+}
+.overview #locator {
+  position: absolute;
+  top: -15px;
+  left: -10px;
+  width: 20px;
+  height: 15px;
+  filter: drop-shadow(0 1px 2px #121822);
+}
+.overview #locator::before,
+.overview #locator::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #172431;
+  clip-path: polygon(0 0,100% 0,50% 100%);
+}
+.overview #locator::after {
+  inset: 2px 3px 3px;
+  background: #ffdf39;
+}
+.overview #map canvas,
+.overview .tile small,
+.overview .rev {
+  display: none;
+}
+.overview :is(#times,#pb,#map,#speed) {
+  display: flex;
+  width: auto !important;
+  min-width: 0;
+  height: var(--bar-height);
+  align-items: center;
+  gap: 1.2em;
+  padding: 0 1em;
+  background: #111b26eb;
+  border-radius: 4px;
+  margin: 0;
+}
+.overview #times, .overview #pb, .overview #middle {
+  top: 1.4%;
+}
+.overview #times,.overview #map {
+  left: 1.2%;
+}
+.overview #pb,.overview #speed {
+  right: 1.2%;
+}
+.overview #map,.overview #speed {
+  bottom: calc(1.4% + var(--foot));
+  height: calc(var(--bar-height) * .9);
+}
+.overview #current, .overview #kmh {
+  margin: 0;
+  font-size: 1.85em;
+}
+.overview .row {gap: .6em;}
+.overview #kmh {margin-right: .18em;}
+.overview #gear {
+  font-size: 1.5em;
+}
+.overview #pb button {
+  margin: 0;
+  width: auto;
+}
+.overview #middle {
+  gap: .1em;
+}
+.overview #signal {
+  top: 1%;
+  font-size: min(2.6vw, 3.2vh);
+}
+@media (pointer:coarse) {
+  #hud.overview { --foot: 66px; }
+}
+@media (max-width: 850px), (max-height: 510px) {
+  .overview .stripe, .overview #pb:has(button) .row {display:none;}
+  #hud.overview {font-size:10px;}
+  .overview :is(#times,#pb,#map,#speed) {gap:.6em; padding: 0 .65em;}
+  .overview #middle {font-size:8px;}
+  .overview #signal {font-size:16px;}
+}
+@media (max-width: 570px) {
+  .overview #middle,.overview #signal {top: 8%;}
+  .overview #middle {font-size: 10px;}
+  .overview #pb .pos i {font-size:.47em;}
+  .overview #times .row {letter-spacing: 0;}
+  .overview #pb .row {max-width: 13em; letter-spacing: 0;}
+}
