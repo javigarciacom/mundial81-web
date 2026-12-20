@@ -8,7 +8,7 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
   <body>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
@@ -26,6 +26,7 @@
       </symbol>
       <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6" /></symbol>
       <symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></symbol>
+      <symbol id="shrink" viewBox="0 0 24 24"><path d="M10 4v6H4m10-6v6h6M4 14h6v6m4 0v-6h6" /></symbol>
     </svg>
     <canvas id="view"></canvas>
     <main id="menu">
@@ -34,9 +35,14 @@
         Preparando el circuito…
       </section>
       <aside id="plate"></aside>
-      <button id="music" data-act="music" aria-label="Música" aria-pressed="false">
-        <svg aria-hidden="true"><use href="#sound" /></svg> Música
-      </button>
+      <div class="menu-actions">
+        <button id="music" data-act="music" aria-label="Música" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#sound" /></svg><span>Música</span>
+        </button>
+        <button data-act="full" aria-label="Pantalla completa" title="Pantalla completa">
+          <svg aria-hidden="true"><use href="#full" /></svg><span>Pantalla completa</span>
+        </button>
+      </div>
     </main>
     <aside id="warning" hidden>No se ha podido guardar en este navegador</aside>
     <section id="hud" hidden>
@@ -73,6 +79,9 @@
         <button data-act="sound" id="filmSound">
           <svg><use href="#sound" /></svg> Activar sonido
         </button>
+        <button data-act="full" aria-label="Pantalla completa" title="Pantalla completa">
+          <svg aria-hidden="true"><use href="#full" /></svg><span>Pantalla completa</span>
+        </button>
         <button data-act="skip">Saltar <b>››</b></button>
       </div>
       <div id="filmTitle">
@@ -91,6 +100,6 @@
     <section id="intro" hidden>
       <video playsinline></video><button data-act="back">Volver al menú ×</button>
     </section>
-    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/main.js?v=2"></script>
   </body>
 </html>

@@ -1061,52 +1061,64 @@ td small {
     opacity: 1;
   }
 }
-#music {
+.menu-actions {
   position: absolute;
   right: 3.3vw;
   top: max(4vh, env(safe-area-inset-top));
   display: flex;
-  align-items: center;
+  gap: 0.45em;
+}
+.menu-actions button {
   gap: 0.65em;
   padding: 0.84em 1.08em;
   color: var(--paper);
   background: #14202be8;
   border: 1px solid #fff4d860;
   font-size: clamp(0.76rem, 1vw, 1.3rem);
-  text-transform: uppercase;
   letter-spacing: 0.08em;
+}
+#sheet.settings ~ .menu-actions [data-act='full'] {
+  display: none;
 }
 #music[aria-pressed='true'] svg {
   color: #ffc45a;
 }
-#music:hover {
+.menu-actions button:hover {
   background: #9e291c;
 }
 #music:disabled {
   opacity: 0.68;
 }
-@media (max-width: 799px) {
-  #music {
+@media (max-width: 799px), (max-height: 479px) {
+  .menu-actions {
     left: 4%;
     right: auto;
     top: max(2vh, env(safe-area-inset-top));
-    padding: 0.75em;
+  }
+  .menu-actions span,
+  .film-actions [data-act='full'] span {
+    display: none;
+  }
+  .menu-actions button,
+  .film-actions [data-act='full'] {
+    padding: 0;
+    width: 40px;
+    min-height: 40px;
+    font-size: 14px;
   }
 }
 @media (max-height: 479px) {
-  #music {
-    overflow: hidden;
+  .menu-actions {
     left: 1%;
-    right: auto;
     top: 3%;
-    width: 8%;
-    color: transparent;
-    gap: 1.6em;
-    padding: 0.55em;
+    flex-direction: column;
   }
-  #music svg {
-    flex: none;
-    color: white;
-    width: 100%;
+  .menu-actions button {
+    width: min(8vw, 40px);
+  }
+}
+@media (max-width: 370px) and (min-height: 480px) {
+  .menu-actions {
+    flex-direction: column;
   }
 }
