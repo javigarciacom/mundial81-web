@@ -1,0 +1,9 @@
+Mundial ’81
+Motor adaptado de Starter Kit Racing de Kenney y mrdoob (LICENSE).
+Three.js (vendor/THREE-LICENSE).
+Barlow y Barlow Condensed (licencias en vendor).
+La introducción incorpora el cartel del Gran Premio de España de 1981.
+El sonido de colisión procede de Indianapolis 500, grabación de dririthlan
+https://www.youtube.com/watch?v=Ef5osR5Zbdc&t=32s
+Las licencias de las bibliotecas no cubren la grabación, el cartel ni las
+marcas históricas. Sus derechos corresponden a sus respectivos titulares.

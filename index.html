@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Mundial ’81 · Grand Prix</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
+      <symbol id="trophy" viewBox="0 0 24 24">
+        <path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5m-4 2v6m-5 0h10" />
+      </symbol>
+      <symbol id="tune" viewBox="0 0 24 24">
+        <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
+        <circle cx="8.5" cy="7" r="2.5" />
+        <circle cx="15.5" cy="17" r="2.5" />
+      </symbol>
+      <symbol id="sound" viewBox="0 0 24 24">
+        <path d="M3 9h4l5-4v14l-5-4H3zM15 8q4 4 0 8m3-11q7 7 0 14" />
+      </symbol>
+      <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6" /></symbol>
+      <symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></symbol>
+    </svg>
+    <canvas id="view"></canvas>
+    <main id="menu">
+      <section id="sheet">
+        <h1>Mundial <span>’81</span></h1>
+        Preparando el circuito…
+      </section>
+      <aside id="plate"></aside>
+      <button id="music" data-act="music" aria-label="Música" aria-pressed="false">
+        <svg aria-hidden="true"><use href="#sound" /></svg> Música
+      </button>
+    </main>
+    <aside id="warning" hidden>No se ha podido guardar en este navegador</aside>
+    <section id="hud" hidden>
+      <div id="times" class="tile">
+        <div class="row"><i class="stripe"></i><b id="lap"></b></div>
+        <strong id="current"></strong>
+        <small>Última <span id="last"></span></small>
+        <small>Mejor <span id="best"></span></small>
+      </div>
+      <div id="pb" class="tile"></div>
+      <div id="signal" role="img" aria-label="Semáforo de salida" hidden>
+        <i class="amber"></i><i class="amber"></i><i class="red"></i><i class="green"></i>
+      </div>
+      <div id="middle">
+        <b id="delta"></b><span id="message"></span><span id="guide"></span><small id="invalid"></small>
+      </div>
+      <div id="map">
+        <canvas width="410" height="282"></canvas>
+        <div id="corner"></div>
+      </div>
+      <div id="speed">
+        <div><b id="kmh"></b> KM/H <strong id="gear"></strong></div>
+        <div class="rev"><div></div></div>
+      </div>
+      <div id="touch">
+        <button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button
+        ><button data-act="camera">C</button><button data-act="pause">Ⅱ</button
+        ><button data-key="ArrowDown">−</button><button data-key="ArrowUp">+</button>
+      </div>
+    </section>
+    <audio id="score" preload="none" src="assets/score.mp3"></audio>
+    <section id="prologue" hidden>
+      <div class="film-actions">
+        <button data-act="sound" id="filmSound">
+          <svg><use href="#sound" /></svg> Activar sonido
+        </button>
+        <button data-act="skip">Saltar <b>››</b></button>
+      </div>
+      <div id="filmTitle">
+        <i class="stripe"></i> 21 JUNIO · JARAMA
+        <h1>Mundial <span>’81</span></h1>
+      </div>
+      <div id="filmLap" class="caption">
+        <i class="stripe"></i> Gran Premio de España <strong>Vuelta 79 de 80</strong>
+      </div>
+      <div id="filmDriver" class="caption">
+        <b>11</b>
+        <div>Lotus 87 · 5º<strong>Elio de Angelis</strong></div>
+      </div>
+      <div id="filmCue">Última vuelta · Toma el control</div>
+    </section>
+    <section id="intro" hidden>
+      <video playsinline></video><button data-act="back">Volver al menú ×</button>
+    </section>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
