@@ -135,6 +135,19 @@ h3,
   border-radius: 5px;
   width: 13.6em;
 }
+#photo-finish {
+  position: fixed;
+  top: max(4%, env(safe-area-inset-top));
+  left: 3%;
+  display: flex;
+  color: var(--paper);
+  background: #101b26ed;
+  font: normal clamp(16px, 1.65vw, 30px)/1 Grid, sans-serif;
+  text-transform: uppercase;
+  transform: skew(-7deg);
+}
+#photo-finish b, #photo-finish span { padding: .48em .74em; font-weight: normal; }
+#photo-finish b { background:var(--red); }
 #times {
   top: 3%;
   left: 2%;
