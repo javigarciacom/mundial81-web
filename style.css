@@ -1374,3 +1374,24 @@ td small {
 #signal[data-flag="BEL"] { --flag:linear-gradient(90deg,#14171a 33%,#ffda24 33% 66%,#d12127 66%); }
 #signal[data-flag="ESP"] { --flag:linear-gradient(#c31827 25%,#ffcb13 25% 75%,#c31827 75%); }
 #signal[data-flag="MON"] { --flag:linear-gradient(#dc1732 50%,#fff 50%); }
+
+.courses .cards {grid-template-columns: repeat(2,minmax(0,1fr));gap:.35rem;}
+.venue {position:relative; border:1px solid var(--rule);}
+.venue.selected {color:var(--paper); background:var(--ink);}
+.venue .card {width:100%; min-height:4.7rem; gap:.45rem; border:0; padding:.46rem; font-size:.84rem; align-items:flex-start;}
+.venue .card svg {width:30%; align-self:center;}
+.venue .card small {margin-top:.55rem; font-size:.7rem;}
+.venue .variant {position:absolute; right:.32rem; bottom:.28rem; font-size:.78rem;}
+.venue select,.venue .variant span {font:inherit; font-weight:800; width:auto; padding:.16rem; color:inherit; border:0;}
+.venue select {cursor:pointer; background:#19253413; border-bottom:2px solid var(--red);}
+.venue.selected select {background:#fff2;}
+.venue option {color:#192534; background:#fffaf0;}
+.venue .card:hover,.venue.selected .card {color:var(--paper);background:var(--ink);}
+.venue:hover {color:var(--paper);background:var(--ink);}
+@media(max-width:520px){.venue .card {font-size:.77rem;min-height:5rem;}.venue .card small{margin-top:.14rem;}}
+#signal[data-flag="FRA"] {--flag:linear-gradient(90deg,#153671 33%,#fff 33% 66%,#d12127 66%);}
+#signal[data-flag="SUI"] {--flag:linear-gradient(90deg,transparent 42%,white 42% 58%,transparent 58%) center/100% 69% no-repeat,linear-gradient(white,white) center/46% 22% no-repeat,#d12127;}
+#signal[data-flag="CAN"] {--flag:linear-gradient(90deg,#d12127 25%,#fff 25% 75%,#d12127 75%);}
+#signal[data-flag="MEX"] {--flag:linear-gradient(90deg,#027352 33%,#fff 33% 66%,#d12127 66%);}
+#signal[data-flag="RSA"] {--flag:linear-gradient(#ec7926 33%,#fff 33% 66%,#1d4283 66%);}
+#signal[data-flag="JPN"] {--flag:radial-gradient(circle,#c91836 30%,white 31%);}
