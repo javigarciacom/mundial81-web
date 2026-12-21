@@ -1,0 +1,43 @@
+F1 Golden Era · Grabaciones de motores
+
+Autor de las grabaciones originales: Edvvc (Ed Pond), Wikimedia Commons.
+Originales y muestras adaptadas bajo Creative Commons Atribución-CompartirIgual 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Adaptaciones para F1 Golden Era: selección de fragmentos, reducción a mono,
+filtrado, estabilización de tono, ajuste de nivel y fundido para reproducción
+en bucle a 7200 rpm de referencia. Se usan modelos de época como aproximación
+sonora. No son grabaciones a bordo de cada piloto ni de las carreras originales.
+
+w196.wav · Mercedes W196 (1954) static.ogg
+https://commons.wikimedia.org/wiki/File:Mercedes_W196_(1954)_static.ogg
+
+vanwall.wav · Vanwall (1957).ogg
+https://commons.wikimedia.org/wiki/File:Vanwall_(1957).ogg
+
+ms80.wav · Matra-Cosworth MS80 (1969).ogg
+https://commons.wikimedia.org/wiki/File:Matra-Cosworth_MS80_(1969).ogg
+
+lotus79.wav · Lotus-Cosworth 79 (1978).ogg
+https://commons.wikimedia.org/wiki/File:Lotus-Cosworth_79_(1978).ogg
+
+mp42c.wav · McLaren-Tag MP4 2C (1986).ogg
+https://commons.wikimedia.org/wiki/File:McLaren-Tag_MP4_2C_(1986).ogg
+
+alfa182.wav · Alfa Romeo 182 (1982).ogg
+https://commons.wikimedia.org/wiki/File:Alfa_Romeo_182_(1982).ogg
+
+mp44.wav · McLaren-Honda MP4 4 (1988) driven by Bruno Senna.ogg
+https://commons.wikimedia.org/wiki/File:McLaren-Honda_MP4_4_(1988)_driven_by_Bruno_Senna.ogg
+
+b188.wav · Benetton-Ford B188 (1988).ogg
+https://commons.wikimedia.org/wiki/File:Benetton-Ford_B188_(1988).ogg
+
+b192.wav · Benetton-Cosworth B192 (1992).ogg
+https://commons.wikimedia.org/wiki/File:Benetton-Cosworth_B192_(1992).ogg
+
+fw18.wav · Williams-Renault FW18 (1996).ogg
+https://commons.wikimedia.org/wiki/File:Williams-Renault_FW18_(1996).ogg
+
+tg183b.wav · Toleman-Hart TG183B (1983).ogg
+https://commons.wikimedia.org/wiki/File:Toleman-Hart_TG183B_(1983).ogg
