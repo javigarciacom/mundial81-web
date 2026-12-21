@@ -1386,8 +1386,9 @@ td small {
 .venue select {cursor:pointer; background:#19253413; border-bottom:2px solid var(--red);}
 .venue.selected select {background:#fff2;}
 .venue option {color:#192534; background:#fffaf0;}
-.venue .card:hover,.venue.selected .card {color:var(--paper);background:var(--ink);}
-.venue:hover {color:var(--paper);background:var(--ink);}
+.venue.selected .card {color:var(--paper);background:var(--ink);}
+.venue:not(.selected):hover {border-color:var(--blue);background:#41647714;}
+.venue:not(.selected) .card:hover {color:var(--ink);}
 @media(max-width:520px){.venue .card {font-size:.77rem;min-height:5rem;}.venue .card small{margin-top:.14rem;}}
 #signal[data-flag="FRA"] {--flag:linear-gradient(90deg,#153671 33%,#fff 33% 66%,#d12127 66%);}
 #signal[data-flag="SUI"] {--flag:linear-gradient(90deg,transparent 42%,white 42% 58%,transparent 58%) center/100% 69% no-repeat,linear-gradient(white,white) center/46% 22% no-repeat,#d12127;}
@@ -1395,3 +1396,92 @@ td small {
 #signal[data-flag="MEX"] {--flag:linear-gradient(90deg,#027352 33%,#fff 33% 66%,#d12127 66%);}
 #signal[data-flag="RSA"] {--flag:linear-gradient(#ec7926 33%,#fff 33% 66%,#1d4283 66%);}
 #signal[data-flag="JPN"] {--flag:radial-gradient(circle,#c91836 30%,white 31%);}
+
+/* Keep the diagram in view while the list of venues scrolls. */
+#route-preview,
+#sheet.courses ~ #plate { display: none; }
+#menu:has(#sheet.courses) {
+  background-color: #13202c;
+  background-image:
+    linear-gradient(#e9f2f709 1px, transparent 1px),
+    linear-gradient(90deg, #e9f2f709 1px, transparent 1px),
+    radial-gradient(ellipse at 70% 50%, #304656, transparent 65%);
+  background-size: 32px 32px, 32px 32px, cover;
+}
+#sheet.courses ~ #route-preview {
+  position: absolute;
+  inset: max(14vh, 80px) 4vw 7vh 51vw;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  color: var(--paper);
+  text-transform: uppercase;
+}
+#route-preview svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 1.35;
+  filter: drop-shadow(0 3px 1px #0e162a70);
+}
+.route-title small, .route-years span {
+  font-size: .9rem;
+  color: #c1d5df;
+  letter-spacing: .14em;
+}
+.route-title h3 { font-size: min(4.4vw, 8vh); margin-top: .13em; }
+.route-years {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  border-top: 1px solid #fff4d860;
+  padding-top: 1rem;
+}
+.route-years span { margin-right: auto; }
+.route-years button, .route-years b {
+  font: normal 1.5rem/1 Grid, sans-serif;
+  padding: .42em .68em;
+  color: inherit;
+}
+.route-years button { border: 1px solid #fff4d860; }
+.route-years button:hover { background: #fff2; }
+.route-years button[aria-pressed=true] { background: var(--red); border-color: var(--red); }
+#sheet.courses > .primary {
+  position: sticky;
+  bottom: 0;
+  box-shadow: 0 0 0 .45rem var(--paper), 0 1.1rem var(--paper);
+}
+#sheet.courses { padding-bottom: 1.1rem; scroll-padding-bottom: 7rem; }
+@media (max-width: 1050px) {
+  .route-years button, .route-years b { font-size: 1.25rem; padding: .5em .55em; }
+  .route-years span { font-size: .75rem; }
+}
+@media (max-width: 799px) and (min-height: 480px) {
+  #sheet.courses ~ #route-preview { inset: 2vh 6% 63% 6%; }
+  .route-title { text-align: right; padding-left: 92px; }
+  .route-title small { font-size: .72rem; }
+  .route-title h3 { font-size: min(6.6vw, 4.5vh); }
+  .route-years { padding: 0; border: 0; gap: .24rem; }
+  .route-years button, .route-years b { padding: .48em .62em; }
+  #menu:has(#sheet.courses)::before { clip-path: polygon(0 40%, 100% 38%, 100% 100%, 0 100%); }
+}
+@media (max-height: 479px) {
+  #menu:has(#sheet.courses)::before { clip-path: none; width: 53%; }
+  #sheet.courses { left: 2%; width: 49%; gap: .55rem; }
+  #sheet.courses ~ #route-preview { inset: 4% 2% 4% 56%; }
+  #sheet.courses ~ .menu-actions { left: auto; right: 2%; flex-direction: row; }
+  #sheet.courses ~ .menu-actions button { min-height: 32px; width: 32px; }
+  .route-title { padding-right: 74px; }
+  .route-title small { font-size: .64rem; }
+  .route-title h3 { font-size: 3vw; }
+  .route-years { justify-content: center; padding-top: .55rem; gap: .23rem; }
+  .route-years span { display: none; }
+  .route-years button, .route-years b { font-size: 1.14rem; padding: .48em .55em; }
+  .courses .venue .card { font-size: .72rem; min-height: 4.8rem; }
+}
+@media (max-width: 640px) and (max-height: 479px) {
+  .courses .cards { grid-template-columns: 1fr; }
+  .route-years button, .route-years b { font-size: .98rem; padding-inline: .36em; }
+}
+@media (max-width: 370px) {
+  .route-years span { display: none; }
+  .route-years { justify-content: center; }
+}
