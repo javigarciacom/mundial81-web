@@ -1305,3 +1305,72 @@ td small {
   .overview #times .row {letter-spacing: 0;}
   .overview #pb .row {max-width: 13em; letter-spacing: 0;}
 }
+
+#menu h1 { letter-spacing:.012em; word-spacing: .035em; font-size: min(6.45vw, 14vh); }
+#filmTitle h1 { font-size: min(11vw, 19vh); letter-spacing:.012em; }
+.eras { display:grid; gap: .58rem; }
+.era-row {
+  display:grid;
+  grid-template-columns: 19% 32% 1fr 1.15em;
+  align-items:center;
+  gap: .65em;
+  padding: clamp(.55em,1.9vh,1.3em) .85em;
+  background: #fffcf366;
+  border:1px solid var(--rule);
+  border-left: .27em solid var(--ink);
+  text-align:left;
+}
+.era-row b { font: normal clamp(1.7rem,2.88vw,3.8rem)/1 Grid, sans-serif; }
+.era-row span {font-size:clamp(.79rem,1.08vw,1.35rem); line-height:1.04;}
+.era-row small {color:var(--muted); font-size:.75em;}
+.era-row .profile {width:100%;height:auto;fill:none;stroke:none; transform:none;}
+.era-row:hover, .era-row:focus-visible { background:var(--ink);color:var(--paper);border-left-color:var(--red); }
+.era-row:is(:hover,:focus-visible) small {color:#ffd988;}
+@media (max-width: 799px), (max-height: 479px) {
+  #menu h1 {font-size:min(15.7vw,12vh);}
+  .era-row {padding:.69em .55em; gap:.45em;}
+  .era-row b {font-size:clamp(1.55rem,6.6vw,2.7rem);}
+}
+
+/* The national flag drops to start the two early championships. */
+#signal .starter-flag, #signal[data-flag]:not([data-flag=""]) i { display: none; }
+#signal[data-flag]:not([data-flag=""]) {
+  display:block;
+  background:none;
+  border:none;
+  outline:none;
+  box-shadow:none;
+  padding:.28em .18em;
+  filter:drop-shadow(0 .07em .07em #0007);
+}
+#signal[data-flag]:not([data-flag=""]) .starter-flag {
+  display:block;
+  height:1.55em;
+  width:1.52em;
+  border-left:.055em solid #e8ddc0;
+  transform-origin:0 100%;
+  transform:rotate(-18deg);
+}
+#signal[data-phase='green'][data-flag]:not([data-flag=""]) .starter-flag {
+  transform:rotate(78deg) translateX(-.4em);
+  transition:transform .19s ease-out;
+}
+.starter-flag::before {
+  content:"";
+  display:block;
+  height:1em;
+  background:var(--flag);
+  clip-path:polygon(0 0,48% 6%,100% 1%,100% 95%,45% 100%,0 95%);
+}
+#signal[data-flag="GBR"] {
+  --flag:linear-gradient(90deg,transparent 39%,white 39% 43%,#c31834 43% 57%,white 57% 61%,transparent 61%),
+    linear-gradient(transparent 35%,white 35% 40%,#c31834 40% 60%,white 60% 65%,transparent 65%),
+    linear-gradient(33deg,transparent 43%,white 43% 47%,#c31834 47% 53%,white 53% 57%,transparent 57%),
+    linear-gradient(-33deg,#122c61 43%,white 43% 47%,#c31834 47% 53%,white 53% 57%,#122c61 57%);
+}
+#signal[data-flag="NED"] { --flag:linear-gradient(#b52330 33%,#fff 33% 66%,#174183 66%); }
+#signal[data-flag="GER"] { --flag:linear-gradient(#111 33%,#d12127 33% 66%,#ffcf22 66%); }
+#signal[data-flag="ITA"] { --flag:linear-gradient(90deg,#068355 33%,#fff 33% 66%,#d12127 66%); }
+#signal[data-flag="BEL"] { --flag:linear-gradient(90deg,#14171a 33%,#ffda24 33% 66%,#d12127 66%); }
+#signal[data-flag="ESP"] { --flag:linear-gradient(#c31827 25%,#ffcb13 25% 75%,#c31827 75%); }
+#signal[data-flag="MON"] { --flag:linear-gradient(#dc1732 50%,#fff 50%); }

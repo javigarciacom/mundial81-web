@@ -1,4 +1,4 @@
-Mundial ’81
+F1 Golden Era
 Motor adaptado de Starter Kit Racing de Kenney y mrdoob (LICENSE).
 Three.js (vendor/THREE-LICENSE).
 Barlow y Barlow Condensed (licencias en vendor).

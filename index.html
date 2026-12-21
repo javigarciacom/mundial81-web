@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <title>Mundial ’81 · Grand Prix</title>
+    <title>F1 Golden Era · Grand Prix</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="style.css?v=6" />
+    <link rel="stylesheet" href="style.css?v=7" />
   </head>
   <body>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
@@ -34,7 +34,7 @@
     <canvas id="view"></canvas>
     <main id="menu">
       <section id="sheet">
-        <h1>Mundial <span>’81</span></h1>
+        <h1>F1 <span>Golden</span> Era</h1>
         Preparando el circuito…
       </section>
       <aside id="plate"></aside>
@@ -59,6 +59,7 @@
       <div id="pb" class="tile"></div>
       <div id="signal" role="img" aria-label="Semáforo de salida" hidden>
         <i class="amber"></i><i class="amber"></i><i class="red"></i><i class="green"></i>
+        <span class="starter-flag"></span>
       </div>
       <div id="middle">
         <b id="delta"></b><span id="message"></span><span id="guide"></span><small id="invalid"></small>
@@ -89,8 +90,8 @@
         <button data-act="skip">Saltar <b>››</b></button>
       </div>
       <div id="filmTitle">
-        <i class="stripe"></i> 21 JUNIO · JARAMA
-        <h1>Mundial <span>’81</span></h1>
+        <i class="stripe"></i> 21 JUNIO 1981 · JARAMA
+        <h1>F1 <span>Golden</span> Era</h1>
       </div>
       <div id="filmLap" class="caption">
         <i class="stripe"></i> Gran Premio de España <strong>Vuelta 79 de 80</strong>
@@ -104,6 +105,6 @@
     <section id="intro" hidden>
       <video playsinline></video><button data-act="back">Volver al menú ×</button>
     </section>
-    <script type="module" src="js/main.js?v=6"></script>
+    <script type="module" src="js/main.js?v=7"></script>
   </body>
 </html>
