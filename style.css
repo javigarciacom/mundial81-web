@@ -66,6 +66,9 @@ svg {
 [hidden] {
   display: none !important;
 }
+html.hide-cursor, html.hide-cursor * {
+  cursor: none !important;
+}
 #view,
 main,
 #hud,
