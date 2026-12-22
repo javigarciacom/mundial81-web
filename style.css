@@ -646,6 +646,32 @@ td small {
   font-size: 0.72em;
   opacity: 0.76;
 }
+.fastest {
+  display: flex;
+  align-items: baseline;
+  gap: .55em;
+  padding: .5em .65em;
+  border-left: .28em solid #75429a;
+  color: #522773;
+  background: #75429a14;
+  font-variant-numeric: tabular-nums;
+  flex-wrap: wrap;
+}
+.fastest span {
+  font-size: .79em;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+.fastest b {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.quickest {color: #702392;}
+.picked .quickest {color: #efc7ff;}
+#sheet:is(.report,.result) {container-type: inline-size;}
+#sheet:is(.report,.result) :is(table,.fastest) {font-size:clamp(11px,3.55cqw,1rem);}
+#sheet:is(.report,.result) :is(td,th) {padding-inline:.25em;}
+#sheet:is(.report,.result) td:nth-child(2) {overflow-wrap:anywhere;}
 #intro {
   background: black;
 }
