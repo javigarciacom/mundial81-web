@@ -206,6 +206,12 @@ h3,
 #middle :empty {
   display: none;
 }
+#middle #message.in-box {
+  background: #085438f5;
+  box-shadow: inset 0 -3px #79edac;
+  color: #fffce9;
+  font-variant-numeric: tabular-nums;
+}
 #middle #invalid {
   font: 1em Barlow;
   background: #bd291b;
