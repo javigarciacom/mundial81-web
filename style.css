@@ -1384,6 +1384,7 @@ td small {
     linear-gradient(33deg,transparent 43%,white 43% 47%,#c31834 47% 53%,white 53% 57%,transparent 57%),
     linear-gradient(-33deg,#122c61 43%,white 43% 47%,#c31834 47% 53%,white 53% 57%,#122c61 57%);
 }
+#signal[data-flag="INDY"] { --flag:#109343; }
 #signal[data-flag="NED"] { --flag:linear-gradient(#b52330 33%,#fff 33% 66%,#174183 66%); }
 #signal[data-flag="GER"] { --flag:linear-gradient(#111 33%,#d12127 33% 66%,#ffcf22 66%); }
 #signal[data-flag="ITA"] { --flag:linear-gradient(90deg,#068355 33%,#fff 33% 66%,#d12127 66%); }
