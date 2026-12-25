@@ -1,0 +1,59 @@
+{
+  "id": "1976/mclaren-m23d",
+  "year": 1976,
+  "eye": [
+    0,
+    0.8121,
+    -0.2267282967566518
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.815,
+        0.2836,
+        -1.36
+      ],
+      "radius": 0.2836,
+      "width": 0.28632963647566234,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.815,
+        0.2836,
+        -1.36
+      ],
+      "radius": 0.2836,
+      "width": 0.28632963647566234,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.825,
+        0.3652,
+        1.36
+      ],
+      "radius": 0.3652,
+      "width": 0.5067507418397625,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.825,
+        0.3652,
+        1.36
+      ],
+      "radius": 0.3652,
+      "width": 0.5067507418397625,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

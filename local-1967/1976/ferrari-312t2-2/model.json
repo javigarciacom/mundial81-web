@@ -1,0 +1,59 @@
+{
+  "id": "1976/ferrari-312t2-2",
+  "year": 1976,
+  "eye": [
+    0,
+    0.832206,
+    -0.03736163760424564
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.7025,
+        0.2836,
+        -1.28
+      ],
+      "radius": 0.2836,
+      "width": 0.246805606900801,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.7025,
+        0.2836,
+        -1.28
+      ],
+      "radius": 0.2836,
+      "width": 0.246805606900801,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.715,
+        0.3652,
+        1.28
+      ],
+      "radius": 0.3652,
+      "width": 0.4391839762611275,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.715,
+        0.3652,
+        1.28
+      ],
+      "radius": 0.3652,
+      "width": 0.4391839762611275,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

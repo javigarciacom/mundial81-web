@@ -1,0 +1,59 @@
+{
+  "id": "1976/brabham-bt45",
+  "year": 1976,
+  "eye": [
+    -0.0019275415896487986,
+    0.8019000000000001,
+    -0.29078260869565214
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.711,
+        0.2836,
+        -1.232
+      ],
+      "radius": 0.2836,
+      "width": 0.24979186691312386,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.711,
+        0.2836,
+        -1.232
+      ],
+      "radius": 0.2836,
+      "width": 0.24979186691312386,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.762,
+        0.3652,
+        1.232
+      ],
+      "radius": 0.3652,
+      "width": 0.468053412462908,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.762,
+        0.3652,
+        1.232
+      ],
+      "radius": 0.3652,
+      "width": 0.468053412462908,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

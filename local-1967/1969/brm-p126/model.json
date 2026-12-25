@@ -1,0 +1,59 @@
+{
+  "id": "1969/brm-p126",
+  "year": 1969,
+  "eye": [
+    -0.0002,
+    0.7423,
+    0.03428697183098592
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.7842,
+        0.3166,
+        -1.1875
+      ],
+      "radius": 0.3166,
+      "width": 0.2856,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.7842,
+        0.3166,
+        -1.1875
+      ],
+      "radius": 0.3166,
+      "width": 0.2856,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.80635,
+        0.3388,
+        1.1875
+      ],
+      "radius": 0.3388,
+      "width": 0.3961,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.80635,
+        0.3388,
+        1.1875
+      ],
+      "radius": 0.3388,
+      "width": 0.3994,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

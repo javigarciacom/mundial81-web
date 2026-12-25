@@ -1,0 +1,868 @@
+{
+  "1950-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.1a",
+    "source": "https://www.progcovers.com/motor/silverstone500513.jpg",
+    "cars": [
+      16
+    ],
+    "match": "visual",
+    "detail": "Verde británico del coche ilustrado. Se usa el Ferrari verde de Whitehead."
+  },
+  "1950-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.2a",
+    "source": "https://www.progcovers.com/motor/monaco500521.jpg",
+    "cars": [
+      19
+    ],
+    "match": "visual",
+    "detail": "Ilustración en rojo y blanco. Se usa el Maserati del monegasco Louis Chiron."
+  },
+  "1950-indianapolis": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.3a",
+    "source": "https://www.progcovers.com/motor/indianapolis500530.jpg",
+    "cars": [
+      21
+    ],
+    "match": "visual",
+    "detail": "El coche de Indianápolis no está en la parrilla. Se aproxima con el Maserati azul claro de Bira por la parrilla ovalada y los tonos de la ilustración."
+  },
+  "1950-bremgarten": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.4a",
+    "source": "https://www.progcovers.com/motor/bern5006042.jpg",
+    "cars": [
+      4
+    ],
+    "match": "visual",
+    "detail": "Monoplaza rojo con el 4 en el morro."
+  },
+  "1950-spa": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.5a",
+    "source": "https://www.progcovers.com/motor/spa500618.jpg",
+    "cars": [
+      1
+    ],
+    "match": "visual",
+    "detail": "Caricatura de un coche rojo con la parrilla vertical."
+  },
+  "1950-reims": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.6a",
+    "source": "https://www.progcovers.com/motor/reims500702.jpg",
+    "cars": [
+      15,
+      14
+    ],
+    "match": "visual",
+    "detail": "Coche azul francés con el 2 sobre la rejilla. Se usa el Talbot de Rosier."
+  },
+  "1950-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1950.7a",
+    "source": "https://www.progcovers.com/motor/monza50.jpg",
+    "cars": [
+      40
+    ],
+    "match": "visual",
+    "detail": "Silueta roja con la toma de aire ovalada."
+  },
+  "1967-kyalami": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.151a",
+    "source": "https://www.progcovers.com/motor/kyalami670102.jpg",
+    "cars": [
+      1,
+      2
+    ],
+    "match": "visual",
+    "detail": "Coche verde con el 4 y casco blanco. El Brabham es la aproximación por forma y color."
+  },
+  "1967-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.152a",
+    "source": "https://www.progcovers.com/motor/monaco670507.jpg",
+    "cars": [
+      10,
+      20
+    ],
+    "match": "driver",
+    "detail": "BRM de Jackie Stewart delante del Ferrari. La escena corresponde a 1966."
+  },
+  "1967-zandvoort": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.153a",
+    "source": "https://www.progcovers.com/motor/zandvoort670604.jpg",
+    "cars": [
+      14
+    ],
+    "match": "visual",
+    "detail": "Ilustración en blanco y negro con escapes altos. Se usa el Honda blanco de Surtees."
+  },
+  "1967-spa": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.154a",
+    "source": "https://www.progcovers.com/motor/spa670618.jpg",
+    "cars": [
+      20,
+      5
+    ],
+    "match": "team",
+    "detail": "Ferrari rojo número 6 bajo la lluvia."
+  },
+  "1967-bugatti": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.155a",
+    "source": "https://www.progcovers.com/motor/lemans670702.jpg",
+    "cars": [
+      36,
+      14
+    ],
+    "match": "visual",
+    "detail": "El monoplaza azul del grupo se aproxima con el Eagle de Gurney."
+  },
+  "1967-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.156a",
+    "source": "https://www.progcovers.com/motor/silverstone670715.jpg",
+    "cars": [
+      20
+    ],
+    "match": "team",
+    "detail": "Ferrari rojo número 6."
+  },
+  "1967-nord": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.157a",
+    "source": "https://www.progcovers.com/motor/nurburgring670806.jpg",
+    "cars": [
+      2
+    ],
+    "match": "visual",
+    "detail": "Se toma como referencia la franja clara en el morro del coche en primer plano."
+  },
+  "1967-mosport": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.158a",
+    "source": "https://www.progcovers.com/motor/mosport_cover_gp67.jpg",
+    "cars": [
+      20,
+      36
+    ],
+    "match": "team",
+    "detail": "Ferrari rojo con el número conmemorativo 67."
+  },
+  "1967-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.159a",
+    "source": "https://www.progcovers.com/motor/monza_programme.jpg",
+    "cars": [
+      20
+    ],
+    "match": "visual",
+    "detail": "Silueta roja con la bandera italiana y el damero."
+  },
+  "1967-watkins": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.160a",
+    "source": "https://www.progcovers.com/motor/glen67.jpg",
+    "cars": [
+      36
+    ],
+    "match": "visual",
+    "detail": "Monoplaza azul con banda central y casco blanco."
+  },
+  "1967-mexico": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1967.161a",
+    "source": "https://www.f1racecovers.de/images/w1200/1967-10-22-mexico.webp",
+    "cars": [
+      11
+    ],
+    "match": "context",
+    "detail": "Solo se distinguen siluetas. Abre el mexicano Pedro Rodríguez."
+  },
+  "1969-kyalami": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.174a",
+    "source": "https://www.progcovers.com/motor/kya69.jpg",
+    "cars": [
+      1
+    ],
+    "match": "visual",
+    "detail": "Coche rojo con franja dorada de estilo Gold Leaf."
+  },
+  "1969-montjuic": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.175a",
+    "source": "https://www.progcovers.com/motor/montjuic690504.jpg",
+    "cars": [
+      2,
+      7
+    ],
+    "match": "visual",
+    "detail": "Coche rojo con banda blanca delante del verde. Se usan el Lotus y el Brabham."
+  },
+  "1969-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.176a",
+    "source": "https://www.progcovers.com/motor/monaco690518.jpg",
+    "cars": [
+      8
+    ],
+    "match": "visual",
+    "detail": "Coche naranja con el 7. El McLaren conserva el color del dibujo."
+  },
+  "1969-zandvoort": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.177a",
+    "source": "https://www.progcovers.com/motor/zandvoort690621.jpg",
+    "cars": [
+      3
+    ],
+    "match": "context",
+    "detail": "La portada muestra un Opel de calle. Se elige a Stewart, ganador de la prueba."
+  },
+  "1969-charade": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.178a",
+    "source": "https://www.progcovers.com/motor/clermont690706.jpg",
+    "cars": [
+      3
+    ],
+    "match": "team",
+    "detail": "La portada evoca al Matra de Beltoise. Se muestra el Matra MS80 de Stewart."
+  },
+  "1969-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.179a",
+    "source": "https://www.progcovers.com/motor/silverstone690719.jpg",
+    "cars": [
+      1
+    ],
+    "match": "team",
+    "detail": "Lotus Gold Leaf rojo y dorado."
+  },
+  "1969-nord": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.180a",
+    "source": "https://www.progcovers.com/motor/nurburgring690803.jpg",
+    "cars": [
+      6
+    ],
+    "match": "visual",
+    "detail": "Coche rojo delante del grupo en la pintura de Nürburgring."
+  },
+  "1969-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.181a",
+    "source": "https://www.progcovers.com/motor/monza69.jpg",
+    "cars": [
+      6
+    ],
+    "match": "context",
+    "detail": "Solo aparece una bandera. Abre el Ferrari de Amon."
+  },
+  "1969-mosport": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.182a",
+    "source": "https://www.progcovers.com/motor/mosport69.jpg",
+    "cars": [
+      2,
+      5
+    ],
+    "match": "team",
+    "detail": "Lotus Gold Leaf número 12 junto a un McLaren naranja."
+  },
+  "1969-watkins": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.183a",
+    "source": "https://www.progcovers.com/motor/watkinsglen691005.jpg",
+    "cars": [
+      3,
+      1
+    ],
+    "match": "team",
+    "detail": "Matra azul con el 7 delante del Lotus."
+  },
+  "1969-mexico": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1969.184a",
+    "source": "https://www.progcovers.com/motor/mexico691019.jpg",
+    "cars": [
+      8,
+      7
+    ],
+    "match": "visual",
+    "detail": "Coche naranja en primer plano delante de un monoplaza verde."
+  },
+  "1976-interlagos": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.265a",
+    "source": "https://www.f1racecovers.de/images/w1200/1976-01-25-interlagos.webp",
+    "cars": [
+      1
+    ],
+    "match": "driver",
+    "detail": "Ferrari de Lauda con su antiguo dorsal 12."
+  },
+  "1976-kyalami": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.266a",
+    "source": "https://www.progcovers.com/motor/kyalami760306.jpg",
+    "cars": [
+      1,
+      3,
+      7
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 1 de Lauda delante de los otros dos coches."
+  },
+  "1976-longbeach": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.267a",
+    "source": "https://www.progcovers.com/motor/longbeach760328.jpg",
+    "cars": [
+      1,
+      11
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 1 en el centro y McLaren en la parte inferior."
+  },
+  "1976-jarama": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.268a",
+    "source": "https://www.progcovers.com/motor/jarama76.jpg",
+    "cars": [
+      26,
+      2,
+      11
+    ],
+    "match": "visual",
+    "detail": "Monoplaza azul número 28 de otra época. Se usa el Ligier azul por su silueta y decoración."
+  },
+  "1976-zolder": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.269a",
+    "source": "https://www.progcovers.com/motor/zolder760516.jpg",
+    "cars": [
+      11
+    ],
+    "match": "team",
+    "detail": "McLaren Marlboro con el 12. Se usa el M23 de Hunt."
+  },
+  "1976-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.270a",
+    "source": "https://www.progcovers.com/motor/monaco760530.jpg",
+    "cars": [
+      1
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 12 de Lauda con la toma de aire alta."
+  },
+  "1976-anderstorp": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.271a",
+    "source": "https://www.progcovers.com/motor/anderstorp760613.jpg",
+    "cars": [
+      10,
+      5,
+      3
+    ],
+    "match": "driver",
+    "detail": "Número 10 azul con la bandera sueca de Peterson junto al Lotus y el Tyrrell."
+  },
+  "1976-ricard": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.272a",
+    "source": "https://www.progcovers.com/motor/paulricard760704.jpg",
+    "cars": [
+      11,
+      26,
+      1,
+      3
+    ],
+    "match": "driver",
+    "detail": "McLaren número 11 de Hunt delante del Ligier, el Ferrari y el Tyrrell."
+  },
+  "1976-brands": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.273a",
+    "source": "https://www.progcovers.com/motor/brands760718.jpg",
+    "cars": [
+      5
+    ],
+    "match": "team",
+    "detail": "Lotus negro y dorado número 6. Se usa el Lotus de Andretti."
+  },
+  "1976-nord": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.274a",
+    "source": "https://www.progcovers.com/motor/nurburgring760801.jpg",
+    "cars": [
+      1
+    ],
+    "match": "visual",
+    "detail": "Coche rojo de la pintura también utilizada en 1969."
+  },
+  "1976-osterreichring": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.275a",
+    "source": "https://www.progcovers.com/motor/oster76.jpg",
+    "cars": [
+      1
+    ],
+    "match": "driver",
+    "detail": "Ferrari de Lauda con casco rojo."
+  },
+  "1976-zandvoort": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.276a",
+    "source": "https://www.progcovers.com/motor/zandvoort760829.jpg",
+    "cars": [
+      11
+    ],
+    "match": "driver",
+    "detail": "McLaren Marlboro número 11 de Hunt."
+  },
+  "1976-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.277a",
+    "source": "https://www.progcovers.com/motor/monza760912.jpg",
+    "cars": [
+      1
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 1 de Lauda."
+  },
+  "1976-mosport": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.278a",
+    "source": "https://www.progcovers.com/motor/mosport76.jpg",
+    "cars": [
+      28
+    ],
+    "match": "visual",
+    "detail": "Imagen en blanco y negro de un monoplaza con morro ancho y claro."
+  },
+  "1976-watkins": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.279a",
+    "source": "https://www.progcovers.com/motor/watkinsglen761010.jpg",
+    "cars": [
+      11,
+      3,
+      26
+    ],
+    "match": "driver",
+    "detail": "McLaren número 11 de Hunt seguido del Tyrrell y el Ligier."
+  },
+  "1976-fuji": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1976.280a",
+    "source": "https://www.progcovers.com/motor/fuji761024.jpg",
+    "cars": [
+      5
+    ],
+    "match": "visual",
+    "detail": "Coche oscuro con líneas doradas en una foto en movimiento."
+  },
+  "1981-longbeach": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.343a",
+    "source": "https://www.progcovers.com/motor/longbeach81.jpg",
+    "cars": [
+      16,
+      5,
+      27
+    ],
+    "match": "driver",
+    "detail": "Renault número 16 de Arnoux y Brabham número 5 de Piquet en paralelo."
+  },
+  "1981-jacarepagua": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.344a",
+    "source": "https://www.progcovers.com/motor/rio81.jpg",
+    "cars": [
+      5
+    ],
+    "match": "driver",
+    "detail": "Brabham número 5 de Nelson Piquet."
+  },
+  "1981-buenosaires": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.345a",
+    "source": "https://www.f1racecovers.de/images/w1200/1981-04-12-buenosaires.webp",
+    "cars": [
+      2
+    ],
+    "match": "context",
+    "detail": "El collage no permite identificar con seguridad el coche. Abre el argentino Reutemann."
+  },
+  "1981-imola": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.346a",
+    "source": "https://www.progcovers.com/motor/imola81.jpg",
+    "cars": [
+      1,
+      27
+    ],
+    "match": "driver",
+    "detail": "Williams número 1 de Jones delante del Ferrari de Villeneuve."
+  },
+  "1981-zolder": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.347a",
+    "source": "https://www.progcovers.com/motor/zolder810517.jpg",
+    "cars": [
+      27,
+      16
+    ],
+    "match": "team",
+    "detail": "Ferrari rojo número 12. Se usa el Ferrari de Villeneuve de la temporada elegida."
+  },
+  "1981-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.348a",
+    "source": "https://www.progcovers.com/motor/monaco810531.jpg",
+    "cars": [
+      1,
+      27
+    ],
+    "match": "driver",
+    "detail": "Williams número 1 de Jones en primer plano."
+  },
+  "1981-jarama": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.349a",
+    "source": "https://www.progcovers.com/motor/jarama81.jpg",
+    "cars": [
+      26
+    ],
+    "match": "team",
+    "detail": "Los dos Talbot Ligier azules y blancos. Se usa el JS17 de Laffite."
+  },
+  "1981-dijon": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.350a",
+    "source": "https://www.progcovers.com/motor/dijon81.jpg",
+    "cars": [
+      26
+    ],
+    "match": "driver",
+    "detail": "Talbot Ligier número 26 de Jacques Laffite."
+  },
+  "1981-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.351a",
+    "source": "https://www.progcovers.com/motor/silverstone810718.jpg",
+    "cars": [
+      7
+    ],
+    "match": "team",
+    "detail": "McLaren rojo y blanco en primer plano."
+  },
+  "1981-hockenheim": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.352a",
+    "source": "https://www.progcovers.com/motor/hockenheim810802.jpg",
+    "cars": [
+      26
+    ],
+    "match": "visual",
+    "detail": "Dos monoplazas azules encabezan la foto. El Ligier es la aproximación por color."
+  },
+  "1981-osterreichring": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.353a",
+    "source": "https://www.progcovers.com/motor/oster81.jpg",
+    "cars": [
+      11
+    ],
+    "match": "team",
+    "detail": "Lotus negro y dorado con la decoración John Player Special."
+  },
+  "1981-zandvoort": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.354a",
+    "source": "https://www.progcovers.com/motor/zandvoort810830.jpg",
+    "cars": [
+      22,
+      7
+    ],
+    "match": "driver",
+    "detail": "Alfa Romeo Marlboro número 22 de Mario Andretti."
+  },
+  "1981-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.355a",
+    "source": "https://www.progcovers.com/motor/monza81.jpg",
+    "cars": [
+      27
+    ],
+    "match": "visual",
+    "detail": "Ferrari rojo con el 60 del aniversario."
+  },
+  "1981-montreal": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.356a",
+    "source": "https://www.progcovers.com/motor/montreal810927.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari de Gilles Villeneuve con su antiguo dorsal."
+  },
+  "1981-caesars": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1981.357a",
+    "source": "https://www.progcovers.com/motor/caesars811017.jpg",
+    "cars": [
+      27,
+      2,
+      15
+    ],
+    "match": "team",
+    "detail": "Ferrari delante del Williams número 2 y el Renault número 15."
+  },
+  "1988-jacarepagua": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.453a",
+    "source": "https://www.progcovers.com/motor/rio88.jpg",
+    "cars": [
+      12
+    ],
+    "match": "driver",
+    "detail": "McLaren visto desde arriba con el casco amarillo de Senna."
+  },
+  "1988-imola": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.454a",
+    "source": "https://www.progcovers.com/motor/imola880501.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 27 de Alboreto."
+  },
+  "1988-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.455a",
+    "source": "https://www.progcovers.com/motor/monaco880515.jpg",
+    "cars": [
+      11
+    ],
+    "match": "context",
+    "detail": "La ilustración no identifica un coche concreto. Abre Prost, ganador de la prueba."
+  },
+  "1988-mexico": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.456a",
+    "source": "https://www.progcovers.com/motor/mexico880529.jpg",
+    "cars": [
+      1
+    ],
+    "match": "team",
+    "detail": "Lotus Camel amarillo. Se usa el Lotus de Piquet."
+  },
+  "1988-montreal": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.457a",
+    "source": "https://www.progcovers.com/motor/montreal880612.jpg",
+    "cars": [
+      1,
+      11
+    ],
+    "match": "driver",
+    "detail": "Lotus amarillo número 1 de Piquet delante del McLaren."
+  },
+  "1988-detroit": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.458a",
+    "source": "https://www.progcovers.com/motor/detroit88.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 27 de Michele Alboreto."
+  },
+  "1988-ricard": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.459a",
+    "source": "https://www.progcovers.com/motor/paulricard880703.jpg",
+    "cars": [
+      1
+    ],
+    "match": "team",
+    "detail": "El número 29 del primer plano no está en la parrilla. También aparece el Lotus Camel amarillo."
+  },
+  "1988-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.460a",
+    "source": "https://www.progcovers.com/motor/silverstone880710.jpg",
+    "cars": [
+      11,
+      5
+    ],
+    "match": "driver",
+    "detail": "McLaren de Prost con el número 1 de una temporada anterior."
+  },
+  "1988-hockenheim": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.461a",
+    "source": "https://www.progcovers.com/motor/hockenheim880724.jpg",
+    "cars": [
+      5
+    ],
+    "match": "driver",
+    "detail": "Williams Canon número 5 de Nigel Mansell."
+  },
+  "1988-hungaroring": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.462a",
+    "source": "https://www.progcovers.com/motor/hungaroring880807.jpg",
+    "cars": [
+      28
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 28 de Gerhard Berger."
+  },
+  "1988-spa": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.463a",
+    "source": "https://www.progcovers.com/motor/spa880828.jpg",
+    "cars": [
+      20,
+      28
+    ],
+    "match": "driver",
+    "detail": "Benetton de Boutsen en la mitad inferior y Ferrari en la superior."
+  },
+  "1988-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.464a",
+    "source": "https://www.progcovers.com/motor/monza880911.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 27 de Alboreto."
+  },
+  "1988-estoril": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.465a",
+    "source": "https://www.progcovers.com/motor/estoril880925.jpg",
+    "cars": [
+      1
+    ],
+    "match": "driver",
+    "detail": "Lotus Camel número 1 de Nelson Piquet."
+  },
+  "1988-jerez": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.466a",
+    "source": "https://www.progcovers.com/motor/jerez88.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 27 de Michele Alboreto."
+  },
+  "1988-suzuka": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.467a",
+    "source": "https://www.progcovers.com/motor/suzuka88.jpg",
+    "cars": [
+      1
+    ],
+    "match": "team",
+    "detail": "Lotus Camel número 2 de Nakajima. El Lotus disponible es el de Piquet."
+  },
+  "1988-adelaide": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1988.468a",
+    "source": "https://www.progcovers.com/motor/adelaide881113.jpg",
+    "cars": [
+      28,
+      11,
+      1
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 28 de Berger al frente del grupo."
+  },
+  "1993-kyalami": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.533a",
+    "source": "https://www.progcovers.com/motor/kyalami93.jpg",
+    "cars": [
+      5
+    ],
+    "match": "driver",
+    "detail": "Benetton amarillo y verde con el casco de Schumacher."
+  },
+  "1993-interlagos": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.534a",
+    "source": "https://www.progcovers.com/motor/interlagos930328.jpg",
+    "cars": [
+      8
+    ],
+    "match": "context",
+    "detail": "El Minardi blanco número 23 de Christian Fittipaldi no está en la parrilla. Abre Senna, piloto brasileño y ganador de la prueba."
+  },
+  "1993-donington": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.535a",
+    "source": "https://www.progcovers.com/motor/donington930411.jpg",
+    "cars": [
+      0
+    ],
+    "match": "driver",
+    "detail": "Retrato de Damon Hill con el mono y el casco de Williams."
+  },
+  "1993-imola": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.536a",
+    "source": "https://www.progcovers.com/motor/imola930425.jpg",
+    "cars": [
+      27
+    ],
+    "match": "driver",
+    "detail": "Ferrari de Jean Alesi, con su nombre en el casco."
+  },
+  "1993-catalunya": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.537a",
+    "source": "https://www.progcovers.com/motor/catalunya930509.jpg",
+    "cars": [
+      8
+    ],
+    "match": "driver",
+    "detail": "McLaren número 8 de Ayrton Senna."
+  },
+  "1993-monaco": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.538a",
+    "source": "https://www.progcovers.com/motor/monaco930523.jpg",
+    "cars": [
+      8,
+      27
+    ],
+    "match": "team",
+    "detail": "McLaren blanco y rojo con un Ferrari en el retrovisor."
+  },
+  "1993-montreal": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.539a",
+    "source": "https://www.progcovers.com/motor/montreal930613.jpg",
+    "cars": [
+      27
+    ],
+    "match": "visual",
+    "detail": "Ilustración de dos monoplazas con el rojo en cabeza."
+  },
+  "1993-magny": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.540a",
+    "source": "https://www.progcovers.com/motor/magnycours930704.jpg",
+    "cars": [
+      2
+    ],
+    "match": "team",
+    "detail": "Williams Canon con el 6 de otra temporada. Se mantiene el equipo con el Williams de Hill."
+  },
+  "1993-silverstone": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.541a",
+    "source": "https://www.progcovers.com/motor/silverstone930711.jpg",
+    "cars": [
+      8
+    ],
+    "match": "driver",
+    "detail": "McLaren con el casco amarillo de Senna."
+  },
+  "1993-hockenheim": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.542a",
+    "source": "https://www.progcovers.com/motor/hockenheim930725.jpg",
+    "cars": [
+      5
+    ],
+    "match": "context",
+    "detail": "El Sauber negro de Wendlinger no está en la parrilla. Abre el alemán Schumacher."
+  },
+  "1993-hungaroring": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.543a",
+    "source": "https://www.progcovers.com/motor/hungaroring930815.jpg",
+    "cars": [
+      8
+    ],
+    "match": "driver",
+    "detail": "McLaren número 8 de Senna, como en la portada de Barcelona."
+  },
+  "1993-spa": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.544a",
+    "source": "https://www.progcovers.com/motor/spa930829.jpg",
+    "cars": [
+      28,
+      8
+    ],
+    "match": "driver",
+    "detail": "Ferrari número 28 de Berger delante del McLaren de Senna."
+  },
+  "1993-monza": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.545a",
+    "source": "https://www.progcovers.com/motor/monza930912.jpg",
+    "cars": [
+      28
+    ],
+    "match": "driver",
+    "detail": "Ferrari con el casco azul, blanco y rojo de Berger."
+  },
+  "1993-estoril": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.546a",
+    "source": "https://www.progcovers.com/motor/estoril930926.jpg",
+    "cars": [
+      8
+    ],
+    "match": "driver",
+    "detail": "McLaren con el casco amarillo de Senna."
+  },
+  "1993-suzuka": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.547a",
+    "source": "https://www.progcovers.com/motor/suzuka931024.jpg",
+    "cars": [
+      8
+    ],
+    "match": "driver",
+    "detail": "Vista cenital del McLaren con el casco amarillo de Senna."
+  },
+  "1993-adelaide": {
+    "statsF1": "https://www.statsf1.com/images/GetImage.ashx?id=gp.1993.548a",
+    "source": "https://www.progcovers.com/motor/adelaide931107.jpg",
+    "cars": [
+      25,
+      5
+    ],
+    "match": "team",
+    "detail": "Ligier Renault azul en la foto principal y Benetton número 5 en la superior."
+  }
+}

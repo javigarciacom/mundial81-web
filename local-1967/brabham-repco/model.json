@@ -1,0 +1,69 @@
+{
+  "id": "brabham-repco",
+  "model": "Brabham Repco",
+  "driver": "Jack Brabham",
+  "eye": [
+    -0.00024201741654571843,
+    0.7291412,
+    0.11279327832866551
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.667,
+        0.3154,
+        -1.194
+      ],
+      "radius": 0.3154,
+      "width": 0.22483417997097244,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.667,
+        0.3154,
+        -1.194
+      ],
+      "radius": 0.3154,
+      "width": 0.22483417997097244,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.6985,
+        0.3466,
+        1.194
+      ],
+      "radius": 0.3466,
+      "width": 0.28868406657355683,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.6985,
+        0.3466,
+        1.194
+      ],
+      "radius": 0.3466,
+      "width": 0.28600128026070765,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  },
+  "variant": {
+    "pilot": "Denny Hulme",
+    "helmet": "BRABHAMHELMA"
+  },
+  "driverScale": [
+    0.8067247218190615,
+    0.956,
+    0.9037922943002045
+  ]
+}

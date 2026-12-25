@@ -1,0 +1,59 @@
+{
+  "id": "1969/mclaren-m7c-8",
+  "year": 1969,
+  "eye": [
+    -0.00297637502325293,
+    0.7231,
+    -0.008227810419114762
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.76,
+        0.3166,
+        -1.1935
+      ],
+      "radius": 0.3166,
+      "width": 0.2767865340474369,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.76,
+        0.3166,
+        -1.1935
+      ],
+      "radius": 0.3166,
+      "width": 0.2767865340474369,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.75,
+        0.3388,
+        1.1935
+      ],
+      "radius": 0.3388,
+      "width": 0.3684194208470267,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.75,
+        0.3388,
+        1.1935
+      ],
+      "radius": 0.3388,
+      "width": 0.3714888075897563,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

@@ -346,6 +346,19 @@ main:after {
   justify-content: safe center;
   gap: clamp(1.05rem, 3.8vh, 3rem);
 }
+.home nav {
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+}
+.home nav button {
+  min-height: clamp(36px, 8vh, 2.7em);
+  padding: 0 .85em;
+  font: normal 1.42rem/1 Grid, Impact, sans-serif;
+  letter-spacing: normal;
+  border: 1px solid transparent;
+}
+.home nav .plain { border-color: var(--rule); }
+.home nav svg { width: 1.1em; height: 1.1em; }
 .kicker,
 .stamp,
 .caps,
@@ -617,6 +630,25 @@ input[type='range'] {
   border: 1px solid var(--rule);
   padding: 0.36em;
 }
+.conditions {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: .75rem;
+}
+.conditions label { gap: .4em; }
+.conditions select { flex: 1; min-width: 0; width: auto; }
+@media (max-width: 390px), (min-width: 800px) and (max-width: 1020px) {
+  .conditions { gap: .45rem; }
+  .conditions label { flex-direction: column; align-items: stretch; padding-block: .35em; }
+  .conditions select { width: 100%; }
+}
+#qualityNote {
+  font-size: .83rem;
+  font-weight: 600;
+  color: var(--blue);
+  padding: .38em 0;
+  border-bottom: 1px solid var(--rule);
+}
 input[type='checkbox'] {
   width: 1.4em;
   height: 1.4em;
@@ -760,12 +792,15 @@ td small {
 #hud.cockpit #map {
   width: 9em;
 }
-@media (min-width: 800px) and (max-height: 930px) {
+@media (min-width: 800px) and (max-height: 1100px) {
   #sheet.settings {
-    padding: 2vh 0;
-    gap: .65rem;
+    padding: 1.35vh 0;
+    gap: .48rem;
   }
-  .settings label { min-height: 2.45em; }
+  .settings label { min-height: 2.14em; }
+  .settings :is(select, input[type='range']) { min-height: 2em; padding-block: .24em; }
+  .settings h3 { font-size: 2.6rem; }
+  .settings nav .choice { padding-block: .42em; }
   .settings nav { gap: .38rem; }
   .settings .primary { min-height: 2.15em; padding-block: .4em; }
 }
@@ -801,9 +836,6 @@ td small {
     height: 59%;
     padding: 1.4vh 0 3vh;
     gap: 0.78rem;
-  }
-  #sheet.home {
-    justify-content: safe center;
   }
   #plate {
     top: 2%;
@@ -1148,13 +1180,15 @@ td small {
 #sheet.settings ~ .menu-actions [data-act='full'] {
   display: none;
 }
-#music[aria-pressed='true'] svg {
+:is(#music, #filmMusic)[aria-pressed='true'] svg {
   color: #ffc45a;
 }
+#filmMusic[aria-pressed='true'] .slash { display: none; }
+#filmMusic .slash { stroke: #ff755d; stroke-width: 3; }
 .menu-actions button:hover {
   background: #9e291c;
 }
-#music:disabled {
+:is(#music, #filmMusic):disabled {
   opacity: 0.68;
 }
 @media (max-width: 799px), (max-height: 479px) {
@@ -1164,11 +1198,11 @@ td small {
     top: max(2vh, env(safe-area-inset-top));
   }
   .menu-actions span,
-  .film-actions [data-act='full'] span {
+  .film-actions :is([data-act='full'], #filmMusic) span {
     display: none;
   }
   .menu-actions button,
-  .film-actions [data-act='full'] {
+  .film-actions :is([data-act='full'], #filmMusic) {
     padding: 0;
     width: 40px;
     min-height: 40px;
@@ -1380,7 +1414,7 @@ td small {
   .era-row b {font-size:clamp(1.55rem,6.6vw,2.7rem);}
 }
 
-/* The national flag drops to start the two early championships. */
+/* The national flag drops to start the early championships. */
 #signal .starter-flag, #signal[data-flag]:not([data-flag=""]) i { display: none; }
 #signal[data-flag]:not([data-flag=""]) {
   display:block;
@@ -1465,7 +1499,7 @@ td small {
   color: var(--paper);
   text-transform: uppercase;
 }
-#route-preview svg {
+#route-preview .route-art > svg {
   width: 100%;
   height: 100%;
   stroke-width: 1.35;
@@ -1533,4 +1567,288 @@ td small {
 @media (max-width: 370px) {
   .route-years span { display: none; }
   .route-years { justify-content: center; }
+}
+
+#signal[data-flag="USA"] { --flag:linear-gradient(#203568,#203568) left top/43% 54% no-repeat,repeating-linear-gradient(#b4232c 0 7.69%,#fff 7.69% 15.38%); }
+#signal[data-flag="BRA"] { --flag:radial-gradient(circle,#243b80 18%,transparent 19%),conic-gradient(from 45deg,#ffda23 25%,#ffda23 0) center/55% 60% no-repeat,#158649; }
+#signal[data-flag="AUT"] { --flag:linear-gradient(#d61a23 33%,#fff 33% 66%,#d61a23 66%); }
+#signal[data-flag="SWE"] { --flag:linear-gradient(90deg,transparent 32%,#ffca24 32% 44%,transparent 44%),linear-gradient(#16659a 40%,#ffca24 40% 60%,#16659a 60%); }
+
+#grid67 {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #101921;
+  color: #fff;
+  text-align: center;
+  padding-top: 46vh;
+  font: 600 1.1rem system-ui;
+}
+#signal[data-flag="ARG"] { --flag:radial-gradient(circle,#f3bd35 10%,transparent 11%),linear-gradient(#73bcdf 33%,#fff 33% 67%,#73bcdf 67%); }
+#signal[data-flag="HUN"] { --flag:linear-gradient(#c43245 33%,#fff 33% 67%,#3c7249 67%); }
+#signal[data-flag="POR"] { --flag:radial-gradient(circle at 40% 50%,#f3bd35 12%,transparent 13%),linear-gradient(90deg,#147234 40%,#db2922 40%); }
+#signal[data-flag="AUS"] { --flag:linear-gradient(90deg,transparent 42%,#e83939 42% 58%,transparent 58%) left top/50% 50% no-repeat,linear-gradient(transparent 40%,#e83939 40% 60%,transparent 60%) left top/50% 50% no-repeat,radial-gradient(circle at 25% 75%,white 5%,transparent 6%),radial-gradient(circle at 75% 25%,white 4%,transparent 5%),radial-gradient(circle at 75% 75%,white 4%,transparent 5%),radial-gradient(circle at 62% 48%,white 4%,transparent 5%),radial-gradient(circle at 90% 42%,white 4%,transparent 5%),#152658; }
+
+/* Championship guide and television preview */
+#broadcast, #sheet.calendar ~ #plate { display: none; }
+#sheet.calendar { padding-block: 4.5vh; gap: clamp(.55rem,1.8vh,1.25rem); }
+.calendar header, .round-selector, .exhibition header, .turn-page { display: flex; align-items: center; justify-content: space-between; }
+.turn-page { gap: .45rem; flex-shrink: 0; }
+.calendar h3 { font-size: min(4vw, 8vh); }
+.turn-page button {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--rule);
+  font-size: 1.18rem;
+}
+.turn-page button:first-child svg { transform: rotate(180deg); }
+.turn-page button:hover, .turn-page button:focus-visible { background: var(--ink); color: var(--paper); }
+.round-selector { padding-top: 1rem; border-top: 2px solid var(--ink); gap: .45rem; }
+:is(.round-selector, .exhibition) .turn-page button:first-child svg { transform: rotate(-90deg); }
+:is(.round-selector, .exhibition) .turn-page button:last-child svg { transform: rotate(90deg); }
+#event-info .stamp { color: var(--red); border: 0; padding: 0; }
+#event-info strong { display: block; font: 2.08rem/1.1 Grid, Impact, sans-serif; text-transform: uppercase; margin: .28em 0 .11em; }
+#sheet.calendar .schedule {
+  flex: 0 1 auto;
+  min-height: 7rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--blue) transparent;
+  position: relative;
+  border-bottom: 1px solid var(--rule);
+}
+.event {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1.9em 4.1em 1fr 3.3em;
+  gap: .4em;
+  min-height: 2.8rem;
+  padding: .3em .65em;
+  align-items: center;
+  font-size: .99rem;
+  text-align: left;
+  border-top: 1px solid var(--rule);
+}
+.event span, .event time { font-size: .86em; font-variant-numeric: tabular-nums; color: var(--muted); }
+.event svg { width: 100%; height: 2.1em; stroke-width: 4.7; }
+.event[aria-current] { color: var(--paper); background: var(--ink); box-shadow: inset .31rem 0 var(--red); }
+.event[aria-current] :is(span,time) { color: #ffcd73; }
+.event:focus-visible { outline-offset: -3px; }
+#sheet.calendar ~ #broadcast { display: block; color: var(--paper); }
+#broadcast > button {
+  position: absolute;
+  top: 5vh;
+  left: 50%;
+}
+.programme-cover {
+  position: relative;
+  padding: .38rem;
+  background: #fff9e9;
+  box-shadow: 0 8px 26px #1119;
+  transform: rotate(-3deg);
+  transition: transform .18s ease;
+}
+.programme-cover:hover { transform: rotate(0) scale(1.05); }
+#broadcast > button img { display: block; max-height: 39vh; max-width: 22vw; }
+.programme-cover span {
+  position: absolute; bottom: -.55rem; right: -.55rem; display: grid; place-items: center;
+  background: var(--ink); color: white; width: 2.2rem; height: 2.2rem; border-radius: 50%;
+}
+.commentary {
+  display: flex; align-items: center; gap: .84em; position: absolute; bottom: 6vh; right: 4vw;
+  background: #14202bef; padding: .8rem 1.5rem .85rem .92rem;
+  border-left: .35rem solid var(--red); font-size: 1.15rem; text-transform: uppercase;
+}
+.commentary:empty { display: none; }
+.commentary div { font: 1.6em/1 Grid, Impact, sans-serif; }
+.commentary small { display: block; letter-spacing: .12em; font: .5em/1.2 Barlow,sans-serif; margin-top: .35em; }
+#programme {
+  background: var(--paper); color: var(--ink); padding: .65rem; max-width: 96vw; max-height: 96dvh;
+  border: 0; box-shadow: 0 14px 80px #0009;
+}
+#programme::backdrop { background: #0e1620df; }
+#programme img { display: block; margin: auto; max-width: 89vw; max-height: 81dvh; }
+#programme button { position: absolute; top: .65rem; right: .65rem; width: 2.7rem; height: 2.7rem; color: white; background: var(--ink); font-size: 2rem; }
+#programme p { margin: .52rem .3rem .1rem; color: var(--ink); text-align: center; }
+#programme small { display: block; margin: .35rem auto 0; max-width: 46ch; font-size: .92rem; color: var(--muted); }
+.distance-help { margin-top: .6em; font-size: .91rem; }
+@media (max-width: 1040px) {
+  #broadcast > button { top: max(12vh, 68px); }
+  #broadcast > button img { max-height: 31vh; }
+  .event { font-size: .9rem; }
+}
+@media (max-width: 799px) and (min-height: 480px) {
+  #sheet.calendar { padding: .7vh 0 2vh; gap: 1.05vh; }
+  .calendar h3 { font-size: min(8vw,5vh); }
+  .turn-page button { height: 2.5rem; width: 2.8rem; }
+  .round-selector { padding-top: .5rem; }
+  #event-info strong { font-size: 1.65rem; }
+  #sheet.calendar .schedule { min-height: 5.6rem; }
+  #broadcast > button { top: 3vh; left: 4%; padding: 3px; }
+  #broadcast > button img { max-width: 30vw; max-height: 29vh; }
+  #sheet.calendar ~ .menu-actions { left: auto; right: 4%; }
+  .commentary { bottom: 63.5%; font-size: .77rem; padding: .5rem .72rem; }
+  .commentary div { font-size: 1.55em; }
+  .commentary small { font-size: .64em; }
+}
+@media (max-height: 479px) {
+  #menu:has(#sheet.calendar)::before { clip-path: none; width: 51%; }
+  #sheet.calendar { left: 2%; width: 47%; gap: .45rem; padding-block: 2vh; }
+  #sheet.calendar .schedule { min-height: 3rem; }
+  #sheet.calendar .kicker { min-height: 1rem; }
+  .calendar h3 { font-size: 1.8rem; }
+  .turn-page button { height: 2.25rem; width: 2.35rem; }
+  .round-selector { padding-top: .35rem; }
+  #event-info strong { font-size: 1.4rem; margin-block: .1em; }
+  #event-info p { font-size: .85rem; }
+  #broadcast > button { left: 53%; top: 4%; padding: 3px; }
+  #broadcast > button img { max-width: 16vw; max-height: 36vh; }
+  #sheet.calendar ~ .menu-actions { left: auto; right: 2%; }
+  .commentary { font-size: .75rem; bottom: 3%; padding: .4rem .8rem; }
+}
+
+/* Single race. Keep the active venue, programme and layout in view. */
+#sheet.exhibition { padding-block: 4.5vh; gap: clamp(.55rem,1.8vh,1.25rem); }
+#sheet.exhibition .cards, #sheet.garage .list {
+  position: relative;
+  flex: 0 1 auto;
+  min-height: 6rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--blue) transparent;
+}
+#sheet.exhibition .cards { display: block; border-block: 1px solid var(--rule); }
+.exhibition .venue { display: flex; align-items: center; border: 0; border-bottom: 1px solid var(--rule); }
+.exhibition .venue.selected { box-shadow: inset .31rem 0 var(--red); }
+.exhibition .venue .variant { position: static; padding-right: .55rem; font-size: .9rem; }
+.exhibition .venue .card {
+  background: none;
+  padding: .32rem .75rem;
+  min-height: 3.4rem;
+  font-size: .95rem;
+  align-items: center;
+  gap: .9rem;
+  flex: 1;
+}
+.exhibition .venue .card svg { height: 2.4rem; width: 3.6rem; }
+.exhibition .venue .card small { margin-top: .15rem; color: var(--muted); font-size: .8rem; }
+.exhibition .selected .card small, .exhibition .selected .variant span { color: #ffcd73; }
+.exhibition .extra-heading { padding: .8rem .75rem; border-bottom: 1px solid var(--rule); }
+.exhibition .card:focus-visible { outline-offset: -3px; }
+.route-art { display: flex; align-items: center; min-height: 0; gap: 1.4vw; }
+.route-art > svg { min-width: 0; flex: 1; }
+.route-art .programme-cover { flex: none; transform: rotate(3deg); margin-right: 1vw; }
+.route-art .programme-cover:hover { transform: scale(1.04); }
+.route-art img { max-width: 16vw; max-height: 40vh; display: block; }
+#sheet.exhibition ~ #route-preview .route-years { gap: .34rem; }
+.exhibition ~ #route-preview .route-years button { padding: .48em .5em; }
+.exhibition ~ #route-preview .route-years:has(button:nth-child(7)) span { display: none; }
+.exhibition ~ #route-preview .route-years button[data-act$="Layout"] { font-family: inherit; font-size: 1.22rem; border: 0; }
+
+/* The transparent drag surface never intercepts menu buttons or the track. */
+#orbit { display: none; }
+#sheet:is(.home, .garage) ~ #orbit {
+  display: block;
+  position: absolute;
+  inset: 0 0 0 49%;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+#orbit:active { cursor: grabbing; }
+#sheet:is(.home, .garage) ~ #plate { pointer-events: none; text-shadow: 0 2px 6px #000b; }
+#sheet.garage .sub { margin-top: .12rem; }
+@media (max-width: 1100px) {
+  .exhibition ~ #route-preview .route-years span { display: none; }
+  .exhibition ~ #route-preview .route-years button { padding-inline: .36em; font-size: 1.15rem; }
+}
+@media (max-width: 799px) and (min-height: 480px) {
+  #sheet.exhibition, #sheet.garage { padding-block: .6vh 2vh; gap: .9vh; }
+  .exhibition .venue .card { min-height: 3rem; padding-block: .2rem; }
+  .exhibition .venue .card svg { height: 2rem; }
+  #sheet.exhibition ~ #route-preview .route-title small { font-size: .66rem; }
+  #sheet.exhibition ~ #route-preview .route-title h3 { font-size: min(5.5vw,3.8vh); }
+  .route-art { gap: 4vw; }
+  .route-art img { max-width: 23vw; max-height: 18vh; }
+  .route-art .programme-cover { padding: .2rem; }
+  .route-art .programme-cover span { width: 1.65rem; height: 1.65rem; font-size: .8rem; }
+  #sheet.exhibition ~ #route-preview .route-years { justify-content: center; gap: .18rem; }
+  #sheet:is(.home, .garage) ~ #orbit { inset: 0 0 61% 0; }
+  #sheet.home { gap: 1.5vh; padding-block: 1vh; }
+  .home nav { gap: .8vh; }
+  .home nav button { min-height: clamp(34px, 6.1vh, 3rem); font-size: 1.28rem; }
+  #sheet.garage .sub { font-size: .85rem; }
+}
+@media (max-height: 479px) {
+  #menu:has(#sheet:is(.home, .garage))::before { clip-path: none; width: 51%; }
+  #sheet:is(.home, .garage) { left: 2%; width: 47%; gap: .4rem; padding-block: 2vh; }
+  #menu .home h1 { font-size: min(8vw, 11vh); }
+  .home nav { gap: 1vh; }
+  .home nav button { min-height: max(32px, 10.5vh); font-size: 1.2rem; }
+  #sheet.exhibition, #sheet.garage { gap: .35rem; padding-block: 1.4vh; }
+  #sheet.garage h3, #sheet.exhibition h3 { font-size: 1.8rem; }
+  #sheet.exhibition .venue .card { min-height: 2.9rem; font-size: .8rem; padding-block: .2rem; }
+  #sheet.exhibition .venue .card svg { height: 2rem; }
+  #sheet:is(.home, .garage) ~ #orbit { inset: 0 0 0 51%; }
+  #sheet:is(.home, .garage) ~ .menu-actions { right: 2%; left: auto; flex-direction: row; }
+  .route-art img { max-height: 43vh; }
+}
+@media (max-width: 950px) {
+  #sheet.exhibition ~ #route-preview .route-years button { flex: 1 1 0; min-width: 0; padding-inline: 0; max-width: 3.4rem; }
+}
+
+/* Season montage. The live Jarama camera takes over on the final cut. */
+#prologue.premiere {
+  --signal: #ff4929;
+  background: #080e14;
+  isolation: isolate;
+  overflow: hidden;
+}
+.premiere :is(#filmTitle,#filmLap,#filmDriver,#filmCue),
+#prologue.premiere::before, #prologue.premiere::after { display: none; }
+#montage, #broadcastID { position:absolute; inset:0; width:100%; height:100%; }
+#montage { object-fit:cover; }
+#broadcastID {
+  background:linear-gradient(to top, #030c17ec, transparent 37%, transparent 76%, #030c1794);
+  border-block: 4.5vh solid #080e14;
+}
+.premiere .film-actions { top: 7vh; }
+.chronicle { position:absolute; left:4.2vw; top:3vh; display:flex; align-items:center; gap:1.2em; }
+.chronicle b { font:normal italic min(2.4vw,4.4vh)/1 Grid; letter-spacing:0; }
+.chronicle em { color:var(--signal); }
+.chronicle span { font-size:.75em; letter-spacing:.25em; padding-left:1.45em; border-left:1px solid #fff9; }
+#slate { position:absolute; left:4.2vw; bottom:7vh; text-shadow:0 2px 14px #0007; }
+#slate div { font:normal italic min(7.7vw,12vh)/.98 Grid; letter-spacing:-.01em; }
+#slate b { color:var(--signal); font-weight:normal; }
+#slate small { display:block; font-size:1.05em; letter-spacing:.18em; margin:.65em 0 0 .45em; }
+#splice { position:absolute; bottom:7.5vh; right:4.5vw; display:flex; gap:.3vw; transform:skewX(-22deg); }
+#splice i { width:1.5vw; height:1.45vh; background:#fff6; }
+#splice .now { background:var(--signal); width:4vw; }
+.returning #slate b { color:#ffc34f; }
+#broadcastID.high { background:linear-gradient(#030c179e,transparent 42%); }
+.high #slate { top:11vh; bottom:auto; text-shadow:0 2px 6px #000d; }
+.high #slate div { font-size:min(5.5vw,9vh); }
+.high #slate small { font-size:.88em; }
+@media (max-aspect-ratio:6/5) {
+  .high #slate { top:22%; }
+  .high #slate div { font-size:9vw; }
+  .high #slate small { font-size:2.6vw; }
+}
+@media (max-aspect-ratio: 6/5) {
+  .chronicle { top:15%; }
+  .chronicle b { font-size:5vw; }
+  #slate div { font-size:10vw; }
+  #slate small { font-size:2.6vw; }
+  #splice { bottom:5.5vh; }
+}
+@media (max-width:660px) {
+  .film-actions { gap:3px; max-width:94vw; }
+  .film-actions button { padding:.5em; font-size:9px; }
+  .film-actions :is([data-act='full'], #filmMusic) { width:32px; min-height:32px; }
+  .film-actions svg { width:15px; height:15px; }
+}
+@media (max-height:490px) {
+  .premiere .film-actions button { min-height:0; height:9vh; font-size:2.4vh; }
 }

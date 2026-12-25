@@ -1,0 +1,59 @@
+{
+  "id": "1969/lotus-49b-bonnier-16",
+  "year": 1969,
+  "eye": [
+    0.008164258696595771,
+    0.7549,
+    0.042713069908814585
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.762,
+        0.3166,
+        -1.332
+      ],
+      "radius": 0.3166,
+      "width": 0.27751491966335123,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.762,
+        0.3166,
+        -1.332
+      ],
+      "radius": 0.3166,
+      "width": 0.27751491966335123,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.7745,
+        0.3388,
+        1.332
+      ],
+      "radius": 0.3388,
+      "width": 0.3804544552613629,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.7745,
+        0.3388,
+        1.332
+      ],
+      "radius": 0.3388,
+      "width": 0.3836241086376883,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

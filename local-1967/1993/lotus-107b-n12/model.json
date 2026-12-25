@@ -1,0 +1,59 @@
+{
+  "id": "1993/lotus-107b-n12",
+  "year": 1993,
+  "eye": [
+    -0.0027,
+    0.7377,
+    -0.38748973900607797
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.889,
+        0.3273,
+        -1.381
+      ],
+      "radius": 0.3273,
+      "width": 0.22199999999999995,
+      "xz_source": "mesh_symmetry",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.889,
+        0.3273,
+        -1.381
+      ],
+      "radius": 0.3273,
+      "width": 0.22199999999999995,
+      "xz_source": "mesh_symmetry",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.823,
+        0.3302,
+        1.381
+      ],
+      "radius": 0.3302,
+      "width": 0.3540000000000001,
+      "xz_source": "mesh_symmetry",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.823,
+        0.3302,
+        1.381
+      ],
+      "radius": 0.3302,
+      "width": 0.3540000000000001,
+      "xz_source": "mesh_symmetry",
+      "mesh_local": true,
+      "ground_residual": 0
+    }
+  }
+}

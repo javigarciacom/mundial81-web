@@ -2,15 +2,17 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <title>F1 Golden Era · Grand Prix</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="style.css?v=25" />
+    <link rel="stylesheet" href="style.css?v=38" />
   </head>
   <body>
+    <aside id="grid67" role="status" hidden>Preparando la parrilla histórica…</aside>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
       <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
       <symbol id="stopwatch" viewBox="0 0 24 24">
@@ -82,13 +84,27 @@
     </section>
     <audio id="score" preload="none" src="assets/score.mp3"></audio>
     <section id="prologue" hidden>
+      <video id="montage" muted playsinline preload="none" disablepictureinpicture src="assets/video/golden-era.mp4"></video>
+      <div id="broadcastID" hidden>
+        <div class="chronicle"><b>F1 <em>Golden</em> Era</b><span>Última vuelta</span></div>
+        <div id="slate"></div>
+        <div id="splice"></div>
+      </div>
       <div class="film-actions">
         <button data-act="sound" id="filmSound">
           <svg><use href="#sound" /></svg> Activar sonido
         </button>
+        <button data-act="music" id="filmMusic" aria-label="Música" aria-pressed="true">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M8 17V6L21 3v11M8 10l13-3"/>
+            <ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/>
+            <path class="slash" d="M2 2l20 20"/>
+          </svg><span>Música</span>
+        </button>
         <button data-act="full" aria-label="Pantalla completa" title="Pantalla completa">
           <svg aria-hidden="true"><use href="#full" /></svg><span>Pantalla completa</span>
         </button>
+        <button data-act="toJarama">Ir al Jarama</button>
         <button data-act="skip">Saltar <b>››</b></button>
       </div>
       <div id="filmTitle">
@@ -107,6 +123,6 @@
     <section id="intro" hidden>
       <video playsinline></video><button data-act="back">Volver al menú ×</button>
     </section>
-    <script type="module" src="js/main.js?v=25"></script>
+    <script type="module" src="js/main.js?v=39"></script>
   </body>
 </html>

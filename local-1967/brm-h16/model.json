@@ -1,0 +1,64 @@
+{
+  "id": "brm-h16",
+  "model": "BRM",
+  "driver": "Mike Spence",
+  "eye": [
+    -0.0003,
+    0.7631,
+    0.4011968813867232
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.8268,
+        0.3154,
+        -1.219
+      ],
+      "radius": 0.3154,
+      "width": 0.2787,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.8268,
+        0.3154,
+        -1.219
+      ],
+      "radius": 0.3154,
+      "width": 0.2787,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.8592,
+        0.3466,
+        1.219
+      ],
+      "radius": 0.3466,
+      "width": 0.3551,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.8592,
+        0.3466,
+        1.219
+      ],
+      "radius": 0.3466,
+      "width": 0.3518,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  },
+  "variant": {
+    "pilot": "Jackie Stewart",
+    "helmet": "SPENCEHELMA"
+  }
+}

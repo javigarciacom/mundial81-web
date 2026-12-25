@@ -1,0 +1,60 @@
+{
+  "id": "honda-ra300",
+  "model": "Honda RA300",
+  "driver": "John Surtees",
+  "eye": [
+    -0.0001,
+    0.7033846,
+    0.01913269245325865
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.8268,
+        0.3154,
+        -1.227
+      ],
+      "radius": 0.3154,
+      "width": 0.2787,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.8268,
+        0.3154,
+        -1.227
+      ],
+      "radius": 0.3154,
+      "width": 0.2787,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.8592,
+        0.3466,
+        1.227
+      ],
+      "radius": 0.3466,
+      "width": 0.3551,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.8592,
+        0.3466,
+        1.227
+      ],
+      "radius": 0.3466,
+      "width": 0.3518,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

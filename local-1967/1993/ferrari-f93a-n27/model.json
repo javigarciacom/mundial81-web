@@ -1,0 +1,59 @@
+{
+  "id": "1993/ferrari-f93a-n27",
+  "year": 1993,
+  "eye": [
+    0,
+    0.736313,
+    -0.3013221337028057
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.845,
+        0.326,
+        -1.465
+      ],
+      "radius": 0.326,
+      "width": 0.31000000000000005,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.845,
+        0.326,
+        -1.465
+      ],
+      "radius": 0.326,
+      "width": 0.31000000000000005,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.8025,
+        0.325,
+        1.465
+      ],
+      "radius": 0.325,
+      "width": 0.381,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.8025,
+        0.325,
+        1.465
+      ],
+      "radius": 0.325,
+      "width": 0.381,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

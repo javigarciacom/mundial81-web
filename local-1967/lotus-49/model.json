@@ -1,0 +1,64 @@
+{
+  "id": "lotus-49",
+  "model": "Lotus 49",
+  "driver": "Graham Hill",
+  "eye": [
+    -0.00009014199255121043,
+    0.6898688000000001,
+    0.018813034592385137
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.762,
+        0.3154,
+        -1.2065
+      ],
+      "radius": 0.3154,
+      "width": 0.2568570391872279,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.762,
+        0.3154,
+        -1.2065
+      ],
+      "radius": 0.3154,
+      "width": 0.2568570391872279,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.7745,
+        0.3466,
+        1.2065
+      ],
+      "radius": 0.3466,
+      "width": 0.32009421554934825,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.7745,
+        0.3466,
+        1.2065
+      ],
+      "radius": 0.3466,
+      "width": 0.3171195297951583,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  },
+  "variant": {
+    "pilot": "Jim Clark",
+    "helmet": "HILL_HELMET"
+  }
+}

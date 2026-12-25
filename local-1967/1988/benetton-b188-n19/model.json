@@ -1,0 +1,59 @@
+{
+  "id": "1988/benetton-b188-n19",
+  "year": 1988,
+  "eye": [
+    0,
+    0.8625,
+    -0.5902497331910351
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.908,
+        0.3273,
+        -1.345
+      ],
+      "radius": 0.3273,
+      "width": 0.32435834266517355,
+      "xz_source": "chassis_reference",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.908,
+        0.3273,
+        -1.345
+      ],
+      "radius": 0.3273,
+      "width": 0.32435834266517355,
+      "xz_source": "chassis_reference",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.841,
+        0.3302,
+        1.345
+      ],
+      "radius": 0.3302,
+      "width": 0.4321070217917676,
+      "xz_source": "chassis_reference",
+      "mesh_local": true,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.841,
+        0.3302,
+        1.345
+      ],
+      "radius": 0.3302,
+      "width": 0.4321070217917676,
+      "xz_source": "chassis_reference",
+      "mesh_local": true,
+      "ground_residual": 0
+    }
+  }
+}

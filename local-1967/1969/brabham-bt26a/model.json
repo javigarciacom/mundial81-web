@@ -1,0 +1,59 @@
+{
+  "id": "1969/brabham-bt26a",
+  "year": 1969,
+  "eye": [
+    0,
+    0.745,
+    -0.04669266677306096
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.7175,
+        0.3166,
+        -1.2065
+      ],
+      "radius": 0.3166,
+      "width": 0.2613083397092579,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.7175,
+        0.3166,
+        -1.2065
+      ],
+      "radius": 0.3166,
+      "width": 0.2613083397092579,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.7875,
+        0.3388,
+        1.2065
+      ],
+      "radius": 0.3388,
+      "width": 0.386840391889378,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.7875,
+        0.3388,
+        1.2065
+      ],
+      "radius": 0.3388,
+      "width": 0.3900632479692441,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

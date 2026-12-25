@@ -1,0 +1,59 @@
+{
+  "id": "1969/matra-ms80",
+  "year": 1969,
+  "eye": [
+    -0.003075587524028028,
+    0.7111,
+    0.04426993865030675
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.775,
+        0.3166,
+        -1.2
+      ],
+      "radius": 0.3166,
+      "width": 0.2822494261667942,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.775,
+        0.3166,
+        -1.2
+      ],
+      "radius": 0.3166,
+      "width": 0.2822494261667942,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.775,
+        0.3388,
+        1.2
+      ],
+      "radius": 0.3388,
+      "width": 0.3807000682085943,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.775,
+        0.3388,
+        1.2
+      ],
+      "radius": 0.3388,
+      "width": 0.3838717678427482,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  }
+}

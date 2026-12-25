@@ -1,8 +1,13 @@
 F1 Golden Era
 Motor adaptado de Starter Kit Racing de Kenney y mrdoob (LICENSE).
-Three.js (vendor/THREE-LICENSE).
+Three.js y GLTFLoader (vendor/THREE-LICENSE).
+Procedencia de cada monoplaza en local-1967, en los archivos LICENSE.md.
+Trazados adaptados de f1-circuits-svg, ROY Jules (vendor/CLASSIC-LICENSE).
+Georreferenciación de Tomislav Bacinger y relieve de Mapzen / Tilezen (vendor/TERRAIN-LICENSE).
 Barlow y Barlow Condensed (licencias en vendor).
-La introducción incorpora el cartel del Gran Premio de España de 1981.
+Programas históricos de los Grandes Premios. Fuentes por prueba en assets/programmes/sources.json.
+La apertura de siete carreras usa música original generada con Sound.
+La introducción de Jarama incorpora el cartel del Gran Premio de España de 1981.
 El sonido opcional de Indianapolis 500 procede de la grabación de dririthlan
 https://www.youtube.com/watch?v=Ef5osR5Zbdc&t=32s
 Las licencias de las bibliotecas no cubren la grabación, el cartel ni las

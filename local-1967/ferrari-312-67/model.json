@@ -1,0 +1,64 @@
+{
+  "id": "ferrari-312-67",
+  "model": "Ferrari 312/67",
+  "driver": "Lorenzo Bandini",
+  "eye": [
+    -0.0002681564245810056,
+    0.7615000000000001,
+    0.02261751570660813
+  ],
+  "wheels": {
+    "FL": {
+      "centre": [
+        -0.7755,
+        0.3154,
+        -1.2
+      ],
+      "radius": 0.3154,
+      "width": 0.2614076560232221,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "FR": {
+      "centre": [
+        0.7755,
+        0.3154,
+        -1.2
+      ],
+      "radius": 0.3154,
+      "width": 0.2614076560232221,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RL": {
+      "centre": [
+        -0.768,
+        0.3466,
+        1.2
+      ],
+      "radius": 0.3466,
+      "width": 0.3174078212290503,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    },
+    "RR": {
+      "centre": [
+        0.768,
+        0.3466,
+        1.2
+      ],
+      "radius": 0.3466,
+      "width": 0.31445810055865925,
+      "xz_source": "chassis_reference",
+      "mesh_local": false,
+      "ground_residual": 0
+    }
+  },
+  "variant": {
+    "pilot": "Chris Amon",
+    "helmet": "BANDINI"
+  }
+}
