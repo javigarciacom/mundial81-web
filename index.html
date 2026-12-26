@@ -9,11 +9,14 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23d52b15'/%3E%3Ctext x='7' y='47' font-size='42' font-family='Arial' font-weight='900' font-style='italic' fill='white'%3E27%3C/text%3E%3C/svg%3E"
     />
-    <link rel="stylesheet" href="style.css?v=38" />
+    <link rel="stylesheet" href="style.css?v=40" />
   </head>
   <body>
     <aside id="grid67" role="status" hidden>Preparando la parrilla histórica…</aside>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="reel" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 4v16M18 4v16M2 9h4M2 15h4M18 9h4M18 15h4M10 9l4 3-4 3z"/>
+      </symbol>
       <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
       <symbol id="stopwatch" viewBox="0 0 24 24">
         <circle cx="12" cy="14" r="8" /><path d="M10 2h4m-2 0v4m6 2 2-2m-8 8 3-4" />
@@ -34,6 +37,90 @@
       <symbol id="shrink" viewBox="0 0 24 24"><path d="M10 4v6H4m10-6v6h6M4 14h6v6m4 0v-6h6" /></symbol>
     </svg>
     <canvas id="view"></canvas>
+    <section id="replay" aria-label="Reproducción de la carrera" hidden>
+      <div class="replay-header">
+        <button data-replay="back" title="Volver (Esc)">‹ Volver</button>
+        <div class="replay-title"><i class="stripe"></i><b></b></div>
+        <div class="replay-stats"></div>
+        <button data-replay="save">
+          <svg aria-hidden="true"><path d="M5 3h14v18l-7-5-7 5z"/></svg><span>Guardar</span>
+        </button>
+        <button data-replay="photo" title="Descargar captura PNG" aria-label="Tomar pantallazo">
+          <svg aria-hidden="true"><path d="M3 7h5l2-3h4l2 3h5v13H3z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span>Captura</span>
+        </button>
+      </div>
+      <div class="replay-deck">
+        <div class="replay-timeline">
+          <output id="replay-time"></output>
+          <input type="range" min="0" step="1" value="0" aria-label="Línea temporal de la carrera"/>
+          <span id="replay-length"></span>
+        </div>
+        <div class="replay-controls">
+          <div class="replay-transport">
+            <button data-replay="prev" title="Fotograma anterior (←)" aria-label="Fotograma anterior">
+              <svg aria-hidden="true"><path d="M5 5v14m14 0L9 12l10-7z"/></svg>
+            </button>
+            <button data-replay="play" aria-label="Pausa">
+              <svg aria-hidden="true"><path/></svg>
+            </button>
+            <button data-replay="next" title="Fotograma siguiente (→)" aria-label="Fotograma siguiente">
+              <svg aria-hidden="true"><path d="M19 5v14M5 5l10 7-10 7z"/></svg>
+            </button>
+            <select id="replay-rate" aria-label="Velocidad de reproducción">
+              <option value="0.25">¼×</option><option value="0.5">½×</option>
+              <option selected value="1">1×</option><option value="2">2×</option>
+            </select>
+          </div>
+          <div class="replay-driver">
+            <button data-replay="priorCar" title="Coche anterior (↑)" aria-label="Coche anterior">‹</button>
+            <div><b class="carNo"></b><span></span><small></small></div>
+            <button data-replay="nextCar" title="Coche siguiente (↓)" aria-label="Coche siguiente">›</button>
+          </div>
+          <div class="replay-lens">
+            <select id="replay-view" aria-label="Cámara" title="Cambiar cámara (C)"></select>
+            <button data-replay="out" title="Alejar" aria-label="Alejar">−</button>
+            <button data-replay="center" title="Restablecer cámara" aria-label="Restablecer cámara">1×</button>
+            <button data-replay="in" title="Acercar" aria-label="Acercar">+</button>
+          </div>
+        </div>
+        <div class="replay-footer">
+          <div class="replay-pan" role="group" aria-label="Desplazar encuadre">
+            <span>Encuadre</span>
+            <button data-replay="left" title="Izquierda (Mayús + ←)" aria-label="Encuadrar a la izquierda"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button data-replay="up" title="Arriba (Mayús + ↑)" aria-label="Encuadrar hacia arriba"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button data-replay="recenter" title="Centrar encuadre" aria-label="Centrar encuadre">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg>
+            </button>
+            <button data-replay="down" title="Abajo (Mayús + ↓)" aria-label="Encuadrar hacia abajo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button data-replay="right" title="Derecha (Mayús + →)" aria-label="Encuadrar a la derecha"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <label class="replay-aperture">Apertura
+            <select id="replay-aperture" title="Un número f menor aumenta el desenfoque">
+              <option value="0">Todo nítido</option>
+              <option value="0.7">f/0,7</option>
+              <option value="1">f/1</option>
+              <option value="1.4">f/1,4</option>
+              <option value="2">f/2</option>
+              <option value="2.8">f/2,8</option>
+              <option value="4">f/4</option>
+              <option value="5.6">f/5,6</option>
+              <option value="8">f/8</option>
+              <option value="11">f/11</option>
+              <option value="16">f/16</option>
+              <option value="22">f/22</option>
+            </select>
+          </label>
+          <div class="replay-focal">
+            <label for="replay-focal">Focal</label>
+            <input id="replay-focal" type="range" min="8" max="200" step="1" aria-label="Distancia focal en milímetros"/>
+            <output for="replay-focal" aria-live="off"></output>
+            <button data-replay="autoFocal" aria-pressed="true" title="Distancia focal automática">Auto</button>
+          </div>
+        </div>
+        <div class="replay-hint" role="status"></div>
+      </div>
+    </section>
     <main id="menu">
       <section id="sheet">
         <h1>F1 <span>Golden</span> Era</h1>
@@ -123,6 +210,6 @@
     <section id="intro" hidden>
       <video playsinline></video><button data-act="back">Volver al menú ×</button>
     </section>
-    <script type="module" src="js/main.js?v=39"></script>
+    <script type="module" src="js/main.js?v=45"></script>
   </body>
 </html>
